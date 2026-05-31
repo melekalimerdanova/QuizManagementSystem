@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "C++ imtahan",
+    "questions": [
+      {
+        "text": "C++ dilində 'Pointer' dəyişəni əlavə etməkk üçün hansı simvoldan istifadə olunur?",
+        "correctIndex": 1,
+        "option0": "&",
+        "option1": "*",
+        "option2": "#",
+        "option3": "%"
+      },
+      {
+        "text": "Hansı açar söz bir classın digər classdan miras almasını təmin edir?",
+        "correctIndex": 0,
+        "option0": "":" (Qoşa nöqtə simvolu)",
+        "option1": "extends açar sözü",
+        "option2": "implements açar sözü",
+        "option3": "parent açar sözü"
+      }
+    ]
+  }
+]
